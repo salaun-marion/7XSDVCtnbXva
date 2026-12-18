@@ -1,0 +1,54 @@
+# See docs at: https://mystmd.org/guide/frontmatter
+
+version: 1
+extends:
+  - meta-jdh.yml
+project:
+  id: ddb2b08b-b59e-4f8c-bcc4-60a9f17d69d6
+  open_access: true
+  plugins:
+    - plugins/fix-link-escapes.mjs
+    - plugins/hermeneutics.mjs
+    - plugins/hide-figure-code.mjs
+    - plugins/jdh-dialogue.mjs
+    - plugins/jdh-figures.mjs
+    - plugins/jdh-lists.mjs
+    - plugins/jdh-table.mjs
+    - plugins/narrative-code.mjs
+    - plugins/zenodo-doi-links.mjs
+  toc:
+    - file: article.md
+  numbering:
+    sound:
+      enabled: true
+      template: Sound %s
+    video:
+      enabled: true
+      template: Video %s
+  bibliography:
+    - references.bib
+  title: ‘Thanks for the moan!’ Disillusionment with the British sickness system, online and in print, 1997–2005
+  keywords:
+    - social security
+    - welfare
+    - Britain
+    - Internet Archive
+    - British Library
+    - history of medicine
+  authors:
+    - name: Gareth Millward
+      orcid: https://orcid.org/0000-0003-2833-0442
+      affiliations:
+        - institution: Institute for Advanced Study
+          ror: https://ror.org/05fj6by70
+          name: Danish Institute for Advanced Study, University of Southern Denmark
+  github: https://github.com/salaun-marion/7XSDVCtnbXva
+  doi: 10.1515/jdh-2023-0001
+  social:
+    url: https://journalofdigitalhistory.org/en/article/7XSDVCtnbXva
+  date: 2025-06-19
+  license: CC-BY-4.0
+  venue:
+    title: History seeing through the web
+site:
+  template: book-theme
